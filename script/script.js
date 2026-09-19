@@ -167,7 +167,7 @@ function getRandom(arr, n) {
 // ---------------- EXAM INIT ----------------
 let selected = [];
 let answers = {};
-let time = 3600;
+let time = 1200;
 let voiceAlertTriggered5Min = false;
 let voiceAlertTriggered1Min = false;
 let examStartedVoiceTriggered = false;
